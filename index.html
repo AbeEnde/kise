@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kise – Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f7f8fa;
+      color: #1a1a2e;
+      line-height: 1.7;
+    }
+    header {
+      background: #1976D2;
+      color: #fff;
+      padding: 32px 24px 24px;
+    }
+    header h1 { font-size: 1.8rem; font-weight: 700; }
+    header p  { font-size: 0.95rem; opacity: 0.85; margin-top: 4px; }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 24px 64px;
+    }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #1565C0;
+      margin: 32px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #e3ecf9;
+    }
+    p  { margin-bottom: 12px; }
+    ul { margin: 8px 0 12px 20px; }
+    li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: #e3f2fd;
+      color: #1565C0;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+    .highlight {
+      background: #e8f5e9;
+      border-left: 4px solid #2e7d32;
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+      font-size: 0.97rem;
+    }
+    .contact {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      padding: 20px;
+      margin-top: 32px;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #888;
+      padding: 24px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Kise – Privacy Policy</h1>
+  <p>Personal Finance Tracker &nbsp;·&nbsp; Effective date: May 2025</p>
+</header>
+
+<main>
+
+  <span class="badge">Last updated: May 2025</span>
+
+  <div class="highlight">
+    <strong>Short version:</strong> Kise stores all your data <em>only on your device</em>.
+    We do not collect, transmit, or sell any personal information. Nothing leaves your phone.
+  </div>
+
+  <h2>1. About Kise</h2>
+  <p>
+    Kise is a personal finance tracking application for Android. It reads SMS messages sent
+    by Ethiopian banks to automatically record your income and expenses. All processing
+    happens entirely on your device using offline algorithms and on-device machine learning.
+  </p>
+
+  <h2>2. Data We Access</h2>
+  <p>Kise requests the following permissions:</p>
+  <ul>
+    <li>
+      <strong>READ_SMS</strong> — To scan your existing SMS inbox for bank transaction
+      messages during initial setup and re-scanning.
+    </li>
+    <li>
+      <strong>RECEIVE_SMS</strong> — To automatically record new bank transactions the
+      moment an SMS arrives, in real time.
+    </li>
+    <li>
+      <strong>POST_NOTIFICATIONS</strong> — To send you reminders about upcoming recurring
+      budget payments (e.g., "your rent is due in 3 days").
+    </li>
+    <li>
+      <strong>RECEIVE_BOOT_COMPLETED</strong> — To reschedule daily budget reminder alarms
+      after the device restarts.
+    </li>
+  </ul>
+  <p>
+    Kise only processes SMS messages that appear to originate from financial institutions
+    (banks, payment services). Non-financial SMS messages are read solely to determine
+    whether they are financial in nature, and are immediately discarded without being stored.
+  </p>
+
+  <h2>3. Data We Store</h2>
+  <p>All data is stored in an encrypted SQLite database on your device. This includes:</p>
+  <ul>
+    <li>Parsed transaction details (amount, type, date, bank, account mask)</li>
+    <li>The raw text of bank SMS messages (for reference and re-parsing)</li>
+    <li>Budget limits and categories you create</li>
+    <li>Salary configuration</li>
+    <li>Lending and borrowing records you enter manually</li>
+    <li>App settings and preferences</li>
+  </ul>
+  <p>
+    A SHA-256 derived PIN hash (using PBKDF2 with a random salt) is stored in your device's
+    private app storage if you enable the PIN lock feature. The actual PIN is never stored.
+  </p>
+
+  <h2>4. Data We Do NOT Collect</h2>
+  <div class="highlight">
+    Kise has <strong>no backend server, no analytics SDK, no advertising SDK, and no
+    cloud storage</strong>. No data is ever transmitted off your device for any reason.
+  </div>
+  <ul>
+    <li>We do not collect personal identifiers (name, email, phone number)</li>
+    <li>We do not transmit SMS content to any server</li>
+    <li>We do not use crash reporting services that send data externally</li>
+    <li>We do not use advertising or tracking libraries</li>
+    <li>We do not share any data with third parties</li>
+    <li>We do not have access to your data — it never leaves your device</li>
+  </ul>
+
+  <h2>5. On-Device Machine Learning</h2>
+  <p>
+    Kise optionally uses a TensorFlow Lite model stored inside the app to help classify
+    transaction categories for unrecognized SMS senders. This model runs entirely on your
+    device. No text is sent to any external AI or cloud service.
+  </p>
+
+  <h2>6. Data Backup and Export</h2>
+  <p>
+    Kise provides an in-app backup feature that saves a copy of your database to your
+    device's local storage (external storage / Files). This backup file is under your
+    full control and is not uploaded anywhere.
+  </p>
+  <p>
+    Kise explicitly excludes its database and preference files from Android's automatic
+    cloud backup (Google Drive backup) to prevent your financial data from being uploaded
+    without your explicit consent.
+  </p>
+
+  <h2>7. Data Deletion</h2>
+  <p>You can delete all data at any time:</p>
+  <ul>
+    <li><strong>In-app:</strong> Settings → Reset Data (wipes all transactions and balances)</li>
+    <li><strong>Complete removal:</strong> Uninstalling the app deletes all app data from
+        your device, including the database and all preferences</li>
+  </ul>
+  <p>
+    Because we have no server-side storage, uninstalling the app is a complete and
+    irreversible deletion of all data associated with Kise.
+  </p>
+
+  <h2>8. Children's Privacy</h2>
+  <p>
+    Kise is not directed at children under the age of 13. We do not knowingly collect
+    information from children. If you believe a child has used this application, you can
+    remove all data by uninstalling the app.
+  </p>
+
+  <h2>9. Security</h2>
+  <p>
+    Your data is stored in a private SQLite database accessible only to the Kise app.
+    Android's application sandboxing prevents other apps from accessing this data.
+    The optional PIN lock uses PBKDF2-SHA256 with a unique salt per installation —
+    the actual PIN is never stored in any form.
+  </p>
+
+  <h2>10. Changes to This Policy</h2>
+  <p>
+    If we update this privacy policy, we will update the "Last updated" date at the top
+    of this page. Continued use of the app after changes constitutes acceptance of the
+    updated policy. Because no data leaves your device, any changes will relate only to
+    on-device data practices.
+  </p>
+
+  <h2>11. Contact</h2>
+  <div class="contact">
+    <p>
+      If you have questions about this privacy policy or about how Kise handles your data,
+      please contact us:
+    </p>
+    <p style="margin-top:12px;">
+      <strong>Email:</strong>
+      <!-- TODO: replace with your actual support email before publishing -->
+      <a href="mailto:abeende@gmail.com">abeende@gmail.com</a>
+    </p>
+    <p>
+      <strong>App:</strong> Kise – Personal Finance Tracker<br />
+      <strong>Developer:</strong> Kise<br />
+      <strong>Country:</strong> Ethiopia
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  © 2025 Kise. All rights reserved. &nbsp;·&nbsp; This app does not collect your data.
+</footer>
+
+</body>
+</html>
